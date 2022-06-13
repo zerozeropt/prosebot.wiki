@@ -28,7 +28,7 @@ An algorithm to validate the writing correction of Prosebot's templates. It enco
     - Validate all templates for a language and context.
 6. **Validate and get status**
     - Validate a text-condition pair and get status.
-    - Status options: \[1, "Success"\] or \[0, $Error\], $Error in one of the [following formats](##Types-of-errors).
+    - Status options: \[1, "Success"\] or \[0, $Error\], $Error in one of the [following formats](Templates-Validation-Algorithm#types-of-errors).
 7. **Generate dictionary**
     - Generate for a context the *vars.json* file to be used in the validation process.
 
