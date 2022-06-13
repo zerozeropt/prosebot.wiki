@@ -1,11 +1,9 @@
-# Prosebot
-
 Prosebot is a template-based natural language generation application. It receives as input template JSON files and domain data in JSON or XML format and produces summaries for the given context.
-The Prosebot system is composed of core context-independent classes and context-dependent classes and elements for each included domain. For more details on the architecture, how to expand and use the tool, please check the [Prosebot Documentation](/Prosebot%20Documentation.md).
+The Prosebot system is composed of core context-independent classes and context-dependent classes and elements for each included domain. For more details on the architecture, how to expand and use the tool, please check the [Prosebot Documentation](Prosebot-Documentation).
 
 Context-independent:
 - Grammar classes to handle the supported languages;
-- A [templates validation algorithm](/Templates%20Validation%20Algorithm.md);
+- A [templates validation algorithm](Templates-Validation-Algorithm);
 - An API for getting the list of languages, the list of contexts and validating the writing of the templates;
 - An abstract data fecther;
 - Abstract managers for handling properties (conditions), entities and templates.
@@ -31,4 +29,4 @@ Prosebot delivers also an API for templates validation:
 
 ## Tutorial
 
-See [how to use the generator](/How%20to%20use%20the%20generator.md) and the [templates validation algorithm](/Templates%20Validation%20Algorithm.md).
+See [how to use the generator](How-to-use-the-generator) and the [templates validation algorithm](Templates-Validation-Algorithm).
