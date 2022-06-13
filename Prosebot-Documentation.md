@@ -1,6 +1,3 @@
-Prosebot Documentation
-===
-
 ## The system:
 
 - [Architecture](/Architecture.md)
