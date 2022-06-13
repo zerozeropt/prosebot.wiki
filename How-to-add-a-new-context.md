@@ -1,5 +1,3 @@
-# How to add a new context
-
 ```
 |prosebot
   |contexts
@@ -15,9 +13,9 @@ In the Prosebot system, each context is a separate folder inside the "contexts" 
 - Managers folder,containing at least a TemplatesManager, a PropertiesManager and an EntitiesManager (the latter can even be extended by separate managers for each language);
 - An index.php file providing the interface to operate with the context (follow the examples of the available contexts).
 
-On how to organize the classes in terms of hierarchy and functionality, please check the source code of the dummy weather example and the [Prosebot Architecture](/Architecture.md) document. See also:
-- [How to add a new language](/How%20to%20add%20a%20new%20language.md)
-- [How to edit connectors](/How%20to%20edit%20connectors.md)
-- [How to edit entities tokens](/How%20to%20edit%20entities%20tokens.md)
-- [How to edit conditions](/How%20to%20edit%20conditions.md)
-- [How to fetch data](/How%20to%20fetch%20data.md)
+On how to organize the classes in terms of hierarchy and functionality, please check the source code of the dummy weather example and the [Prosebot Architecture](Architecture) document. See also:
+- [How to add a new language](How-to-add-a-new-language)
+- [How to edit connectors](How-to-edit-connectors)
+- [How to edit entities tokens](How-to-edit-entities-tokens)
+- [How to edit conditions](How-to-edit-conditions)
+- [How to fetch data](How-to-fetch-data)
