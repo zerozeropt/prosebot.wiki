@@ -1,14 +1,12 @@
-# Architecture
-
 ## Components Diagram
 
 Starting with a higher level of abstraction, the diagram of the components (Fig. 1) depicts an overview of the entire system. It features three major components and corresponding interfaces: Prosebot, Prosebot Editor, and Templates Management Platform.
 
-[Prosebot](/Prosebot.md) is the natural language generator written in PHP that has stored sample data and templates JSON files and is capable of producing articles and validating the writing correction of the templates. It provides an API to the Templates Management Platform to validate the templates' writing.
+[Prosebot](Prosebot) is the natural language generator written in PHP that has stored sample data and templates JSON files and is capable of producing articles and validating the writing correction of the templates. It provides an API to the Templates Management Platform to validate the templates' writing.
 
-[Prosebot Editor](/Prosebot%20Editor.md) is an auxiliary component written in PHP that provides a copy of the template files and an API for their management. With this extra component, it is possible to preserve the templates stored in the Prosebot system while using the Templates Management Platform.
+[Prosebot Editor](Prosebot-Editor) is an auxiliary component written in PHP that provides a copy of the template files and an API for their management. With this extra component, it is possible to preserve the templates stored in the Prosebot system while using the Templates Management Platform.
 
-The [Templates Management Platform](/Templates%20Management%20Platform.md) is a React JS platform that provides a user-friendly interface for helping with creating, editing, deleting, and validating templates.
+The [Templates Management Platform](Templates-Management-Platform) is a React JS platform that provides a user-friendly interface for helping with creating, editing, deleting, and validating templates.
 
 ![Components Diagram](images/ComponentsDiagram.drawio.svg)
 <p align="center">
