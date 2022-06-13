@@ -1,5 +1,3 @@
-# Weather Vocabulary
-
 ## Entities
 
 ### Weather types
