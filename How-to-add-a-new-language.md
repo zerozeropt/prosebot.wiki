@@ -1,5 +1,3 @@
-# How to add a new language
-
 ```
 |prosebot
   |grammars
