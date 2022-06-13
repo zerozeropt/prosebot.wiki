@@ -20,12 +20,12 @@ php -S localhost 8081
         - Available ids: 2267057, 2267095, 2735943, 3137405, 5879092.
 3. Click in the *Submit* button and wait for Prosebot to generate the summary.
 
-![Generator1](/images/Generator1.png)
+![Generator1](images/Generator1.png)
 <p align="center">
 Fig. 1 - Choose context view
 </p>
 
-![Generator2](/images/Generator2.png)
+![Generator2](images/Generator2.png)
 <p align="center">
 Fig. 2 - Generate summary view
 </p>
