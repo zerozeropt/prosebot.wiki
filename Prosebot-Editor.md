@@ -1,5 +1,3 @@
-# Prosebot Editor
-
 Prosebot Editor is an auxiliary component to the Prosebot system with a copy of the template files directory and an API for their management. This component exists so that a user of the Templates Management Platform cannot edit Prosebot templates directly, thus turning the system safer.
 
 Prosebot Editor is composed of:
