@@ -1,5 +1,3 @@
-# Templates
-
 ## JSON root
 
 Instantiate a new template leaf in the JSON hierarchy.
@@ -170,8 +168,8 @@ minute >= 41
 
 ## Vocabulary
 
-- [Football](/Football%20Vocabulary.md)
-- [Weather](/Weather%20Vocabulary.md)
+- [Football](Football-Vocabulary)
+- [Weather](Weather-Vocabulary)
 
 
 ### Connectors
