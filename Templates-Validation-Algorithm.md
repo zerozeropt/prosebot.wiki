@@ -1,11 +1,9 @@
-# Templates Validation Algorithm
-
 An algorithm to validate the writing correction of Prosebot's templates. It encompasses different methods and settings of execution which are described below.
 
 ## Execution Methods
 
 1. **Full validation**
-    Validate syntactic rules described in [Templates](/Templates.md) and check if the entities used are defined in the _vars.json_ file.
+    Validate syntactic rules described in [Templates](Templates) and check if the entities used are defined in the _vars.json_ file.
 2. **No entities definition check**
     Validate syntactic rules but without checking if the entities used are defined.
 4. **Get entities names**
