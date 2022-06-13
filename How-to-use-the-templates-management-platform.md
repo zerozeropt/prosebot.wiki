@@ -1,6 +1,4 @@
-# How to use the templates management platform
-
-The Templates Management Platform depends on interfaces provided by the Prosebot and Prosebot Editor, as described in the [Prosebot Architecture](/Architecture.md) document. See [Prosebot](/How%20to%20use%20the%20generator.md) and [Prosebot Editor](/Prosebot%20Editor.md) on how to get started with each.
+The Templates Management Platform depends on interfaces provided by the Prosebot and Prosebot Editor, as described in the [Prosebot Architecture](Architecture) document. See [Prosebot](How-to-use-the-generator) and [Prosebot Editor](Prosebot-Editor) on how to get started with each.
 
 ## Get started
 
