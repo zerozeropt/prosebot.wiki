@@ -1,5 +1,3 @@
-# Templates Management Platform
-
 The Templates Management Platform is a React JS user-friendly interface for helping on managing templates. It communicates with the Prosebot API to get the available languages and contexts and to validate the writing of the templates, and with the Prosebot Editor API to create, delete and edit them.
 
 It possesses two major views: one for importing template files (Fig. 1) and other for editing the stored templates (Fig. 2).
@@ -33,4 +31,4 @@ On the editing templates view, the user can manage each part of the template fil
 
 ## Tutorial
 
-See [how to use the templates management platform](/How%20to%20use%20the%20templates%20management%20platform.md).
+See [how to use the templates management platform](How-to-use-the-templates-management-platform).
