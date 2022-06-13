@@ -1,6 +1,6 @@
 ## The system:
 
-- [Architecture](/Architecture.md)
+- [Architecture](Architecture)
 - [Prosebot](/Prosebot.md)
     - [Prosebot Editor](/Prosebot%20Editor.md)
     - [Templates Validation Algorithm](/Templates%20Validation%20Algorithm.md)
