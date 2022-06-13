@@ -1,5 +1,3 @@
-# How to edit conditions
-
 ```
 |prosebot
   |contexts
@@ -8,7 +6,7 @@
         |propertiesmanager.php
 ```
 
-Conditions in Prosebot are context-dependent and constructed inside the PropertiesManager\<Context\> object. The PropertiesManager\<Context\> class should extend the PropertiesManager abstract class, as depicted in the [Prosebot Architecture](/Architecture.md).
+Conditions in Prosebot are context-dependent and constructed inside the PropertiesManager\<Context\> object. The PropertiesManager\<Context\> class should extend the PropertiesManager abstract class, as depicted in the [Prosebot Architecture](Architecture).
 
 There are two types of conditions: **properties** (array static::\$template_properties) and **#arg properties** (array static::\$template_arg_properties), both constructed and sorted inside the **public static function construct_properties()** method.
 - **properties** - Global variables of the main entity to combine in template conditions.
@@ -29,7 +27,7 @@ There are two types of conditions: **properties** (array static::\$template_prop
 <=> the best player scored more than 2 goals
 ```
 
-For more details on the use of #Arg, please check the [Templates](/Templates.md) documentation.
+For more details on the use of #Arg, please check the [Templates](Templates) documentation.
 
 Each property in the lists is a Property object, and should receive as parameters:
 1. The name of the property;
