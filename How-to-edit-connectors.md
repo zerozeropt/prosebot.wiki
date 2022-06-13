@@ -1,5 +1,3 @@
-# How to edit connectors
-
 ```
 |prosebot
   |grammars
