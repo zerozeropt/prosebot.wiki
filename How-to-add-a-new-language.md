@@ -29,7 +29,7 @@ class GrammarEN extends Grammar
 }
 ```
 
-The list of connectors, $connectors, should be handled according to the rules described in [here](/How%20to%20edit%20connectors.md).
+The list of connectors, $connectors, should be handled according to the rules described in [here](How-to-edit-connectors).
 
 Finally, the user should write templates for the newly added language and insert them inside the intended context.
 
