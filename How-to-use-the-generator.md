@@ -1,5 +1,3 @@
-# How to use the generator
-
 ## Get started
 
 Prosebot was developed under PHP version 7.4.28.
