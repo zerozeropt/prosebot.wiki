@@ -1,5 +1,3 @@
-# Football Vocabulary
-
 ## Entities
 
 ### Competition
