@@ -1,5 +1,3 @@
-# How to fetch data
-
 ```
 |prosebot
   |contexts
