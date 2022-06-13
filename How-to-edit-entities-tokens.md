@@ -1,5 +1,3 @@
-# How to edit entities tokens
-
 ```
 |prosebot
   |contexts
