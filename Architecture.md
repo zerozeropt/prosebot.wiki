@@ -27,13 +27,13 @@ Fig. 2 - Activity Diagram
 ## Class Diagram
 
 The classes (Fig. 3) are divided into five categories regarding their functionality in the system:
-- Green: Grammar related classes;
+- Green: Grammar-related classes;
 - Blue: Managers;
 - Red: Entities parent classes;
 - Purple: Entities getters;
 - Yellow: Templates validation.
 
-The upper mentioned classes are context-independent and part of the core system of Prosebot. The remaining classes in white are created according to the necessity for the context in use. The example provided in the diagram represents the football context, its entities and managers.
+The upper-mentioned classes are context-independent and part of the core system of Prosebot. The remaining classes in white are created according to the necessity for the context in use. The example provided in the diagram represents the football context, its entities and managers.
 
 ![Class Diagram](images/ClassDiagram.drawio.svg)
 <p align="center">
