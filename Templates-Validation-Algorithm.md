@@ -2,12 +2,9 @@ An algorithm to validate the writing correction of Prosebot's templates. It enco
 
 ## Execution Methods
 
-1. **Full validation**
-    Validate syntactic rules described in [Templates](Templates) and check if the entities used are defined in the _vars.json_ file.
-2. **No entities definition check**
-    Validate syntactic rules but without checking if the entities used are defined.
-4. **Get entities names**
-    Validate syntactic rules, do not check if the entities  used are defined and print the names of the entities separated by their type: property, entity, property of an entity, link and connector (divided by language).
+1. **Full validation** - Validate syntactic rules described in [Templates](Templates) and check if the entities used are defined in the _vars.json_ file.
+2. **No entities definition check** - Validate syntactic rules but without checking if the entities used are defined.
+4. **Get entities' names** - Validate syntactic rules, do not check if the entities used are defined, and print the names of the entities separated by their type: property, entity, property of an entity, link, and connector (divided by language).
     
 ### Execution Settings
 
