@@ -17,6 +17,8 @@ Context-dependent:
     - Sample data in JSON or XML format;
     - Template JSON files.
 
+## API
+ 
 Prosebot also delivers an API for templates validation:
 
 | Method | Status codes  | URL | Params | Data | Description |
