@@ -13,7 +13,7 @@ Example for the English language:
       |grammar.php
 ```
 
-In the Prosebot system, a grammar is a set of connector forms and methods to achieve them. The grammar.php file should contain a grammar class declaration that extends the abstract Grammar class. Thus, it should declare the properties and implement the methods depicted below.
+In the Prosebot system, grammar is a set of connector forms and methods to achieve them. The grammar.php file should contain a grammar class declaration that extends the abstract Grammar class. Thus, it should declare the properties and implement the methods depicted below.
 
 ```
 class GrammarEN extends Grammar
@@ -29,7 +29,7 @@ class GrammarEN extends Grammar
 }
 ```
 
-The list of connectors, $connectors, should be handled according to the rules described in [here](How-to-edit-connectors).
+The list of connectors, $connectors, should be handled according to the rules described [here](How-to-edit-connectors).
 
 Finally, the user should write templates for the newly added language and insert them inside the intended context.
 
