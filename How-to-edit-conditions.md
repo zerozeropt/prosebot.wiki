@@ -27,12 +27,12 @@ There are two types of conditions: **properties** (array static::\$template_prop
 <=> the best player scored more than 2 goals
 ```
 
-For more details on the use of #Arg, please check the [Templates](Templates) documentation.
+For more details on using #Arg, please check the [Templates](Templates) documentation.
 
-Each property in the lists is a Property object, and should receive as parameters:
+Each property in the lists is a Property object and should receive as parameters:
 1. The name of the property;
 2. The function with its return value, having as arguments an object of the main entity and an index;
-3. The weight of the property, used to weight the conditions when choosing templates. The greater the weight of a fulfilled condition, the greater the probability of a template being chosen.
+3. The weight of the property is used to weight the conditions when choosing templates. The greater the weight of a fulfilled condition, the greater the probability of a template being chosen.
 
 ```
 new Property('player_goal', function ($match, $n) {
