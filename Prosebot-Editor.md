@@ -4,7 +4,9 @@ Prosebot Editor is composed of:
 - Templates directory
     - Football;
     - Weather.
-- API endpoints for managing the templates directory:
+- API endpoints for managing the templates directory.
+
+## API
 
 | Method | Status codes | URL | Params | Data | Description |
 | ------ | ------------ | --- | ------ | ---- | ----------- |
