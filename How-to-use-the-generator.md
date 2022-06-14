@@ -14,11 +14,11 @@ php -S localhost 8081
     - Football:
         - Main entity: **Match**;
         - Available ids: 7808294, 8050334, 8613676;
-        - In the football context there is still a *Show stats* checkbox to choose whether to show the statistics of the match.
+        - In the football context, there is still a *Show stats* checkbox to choose whether to show the statistics of the match.
     - Weather:
         - Main entity: **City**;
         - Available ids: 2267057, 2267095, 2735943, 3137405, 5879092.
-3. Click in the *Submit* button and wait for Prosebot to generate the summary.
+3. Click on the *Submit* button and wait for Prosebot to generate the summary.
 
 ![Generator1](images/Generator1.png)
 <p align="center">
