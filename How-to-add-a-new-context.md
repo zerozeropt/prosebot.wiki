@@ -19,3 +19,30 @@ Please check the source code of the dummy weather example and the [Prosebot Arch
 - [How to edit entities tokens](How-to-edit-entities-tokens)
 - [How to edit conditions](How-to-edit-conditions)
 - [How to fetch data](How-to-fetch-data)
+
+To start using the new context created, the user must add it to the contexts array in the *global_vars.php* file.
+
+```
+function get_globals()
+{
+  $globals = [
+      "contexts" => [
+        (...)
+      ]
+}
+```
+
+If a user intends to validate the templates of a newly inserted context, he should first:
+1. Add the main entity class to the list in the *global_vars.php* file;
+
+```
+function get_globals()
+{
+  $globals = [
+      "main_entities_classes" => [
+        (...)
+      ]
+}
+```
+2. With Prosebot running, go to the *Validate Templates* page and generate the context dictionary.
+3. Finally, validate the templates.
