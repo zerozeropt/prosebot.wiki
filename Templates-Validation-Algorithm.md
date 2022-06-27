@@ -1,33 +1,40 @@
-An algorithm to validate the writing correction of Prosebot's templates. It encompasses different methods and settings of execution which are described below.
+An algorithm to validate the writing correction of Prosebot's templates. It encompasses different methods, settings of execution and actions which are described below.
+
+### Execution Settings
+
+1. **Context** input
+    - Football
+    - Weather
+2. **Languages** input
+    - Brazilian Portuguese
+    - English
+    - Portuguese
+    - Spanish
+3. **Hierarchy** checkbox
+    - Checked = traverse the tree hierarchy, leave out of the validation the templates which are not mentioned by parent nodes; print warnings if a template key is defined but not traversed by the tree hierarchy.
+    - Not checked = validate all template nodes.
 
 ## Execution Methods
 
 1. **Full validation** - Validate syntactic rules described in [Templates](Templates) and check if the entities used are defined in the _vars.json_ file.
 2. **No entities definition check** - Validate syntactic rules but without checking if the entities used are defined.
 4. **Get entities' names** - Validate syntactic rules, do not check if the entities used are defined, and print the names of the entities separated by their type: property, entity, property of an entity, link, and connector (divided by language).
-    
-### Execution Settings
 
-1. **Languages** input
-    - Brazilian Portuguese
-    - English
-    - Portuguese
-    - Spanish
-2. **Hierarchy** checkbox
-    - Checked = traverse the tree hierarchy, leave out of the validation the templates which are not mentioned by parent nodes; print warnings if a template key is defined but not traversed by the tree hierarchy.
-    - Not checked = validate all template nodes.
-3. **Choose file** input
+## Actions
+
+1. **Validate input file**
     - Choose the template JSON file to validate.
-4. **Text-Condition** inputs
+2. **Text-Condition pair**
     - Validate a single "text" and/or "condition".
     - It does not check if a "template_name" is defined.
-5. **Validate all**
-    - Validate all templates for a language and context.
-6. **Validate and get status**
+3. **Validate all**
+    - Validate all template files for a given context and language.
+4. **Validate and get status**
     - Validate a text-condition pair and get status.
     - Status options: \[1, "Success"\] or \[0, $Error\], $Error in one of the [following formats](Templates-Validation-Algorithm#types-of-errors).
-7. **Generate dictionary**
-    - Generate for a context the *vars.json* file to be used in the validation process.
+    - Not available in the interface, only through function definition.
+5. **Generate dictionary**
+    - Generate, for a context, the *vars.json* file to be used in the validation process.
 
 ## Types of errors
 
