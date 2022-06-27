@@ -1,6 +1,6 @@
 An algorithm to validate the writing correction of Prosebot's templates. It encompasses different methods, settings of execution and actions which are described below.
 
-### Execution Settings
+## Execution Settings
 
 1. **Context** input
     - Football
