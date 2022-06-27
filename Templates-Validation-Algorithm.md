@@ -1,4 +1,9 @@
-An algorithm to validate the writing correction of Prosebot's templates. It encompasses different methods, settings of execution and actions which are described below.
+An algorithm to validate the writing correction of Prosebot's templates. It encompasses different methods, settings of execution and actions which are described below. Figure 1 shows the user interface for the validation of Prosebot's templates.
+
+![TemplatesValidation](images/TemplatesValidation.png)
+<p align="center">
+Fig. 1 - Templates Validation Page
+</p>
 
 ## Execution Settings
 
