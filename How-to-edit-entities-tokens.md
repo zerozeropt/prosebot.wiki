@@ -49,11 +49,11 @@ Gets the value directly from the return value of a method inside the correspondi
 ```
 construct($getter_function, $classname, $has_event = false)
 ```
-\$getter_function - Name of the get method implemented by the Sub-Entity($classname) that returns the variable's value.
-\$classname - Name of the class of the entity that implements the method.
+\$getter_function - Name of the get method implemented by the Main-Entity that returns the Sub-Entity object.
+\$classname - Name of the class of the Sub-Entity.
 \$has_event - Whether the getter function as an event key as argument.
 
-Gets the value from the return value of a method inside a Sub-Entity object. EntityGetterSub declarations are only used in entity lists inside a class that extends the MainEntityData abstract class.
+Gets the Sub-Entity object. EntityGetterSub declarations are only used in entity lists inside a class that extends the MainEntityData abstract class.
 
 ## EntityGetterManager
 
