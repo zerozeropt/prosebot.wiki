@@ -12,7 +12,7 @@ Fig. 1 - Import Page
 Fig. 2 - Home Page
 </p>
 
-On the importing file view, the user must select the context and the language from which the template file belongs before uploading it.
+In the file import view, the user must select the context and the language to which the template file belongs before uploading it.
 
 On the editing templates view, the user can manage each part of the template files:
 - View each template file individually and corresponding template keys;
