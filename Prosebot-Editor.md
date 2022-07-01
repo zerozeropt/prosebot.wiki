@@ -14,7 +14,7 @@ Prosebot Editor is composed of:
 | GET    | 200 (Success), 400 (Failure) | /api/get_files_names.php | context, lang | - | Get template files names |
 | GET    | 200 (Success), 400 (Failure) | /api/get_file_data.php | context, lang, path | - | Get the data of a specific template file |
 | POST   | 200 (Success), 400 (Failure) | /api/create.php | context, lang | file, name | Create a template file |
-| PUT    | 200 (Success), 400 (Failure) | /api/update.php | context, lang, name | file | Edit a template file data |
+| PUT    | 200 (Success), 400 (Failure) | /api/update.php | context, lang, name | file | Edit the data of a template file |
 | PUT    | 200 (Success), 400 (Failure) | /api/rename_file.php | context, lang, name | filename | Rename a template file |
 
 ## Get started
