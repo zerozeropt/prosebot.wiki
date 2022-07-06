@@ -27,7 +27,7 @@ Fig. 1 - Import Page
 
 ## View template file
 
-On the right side of the home page, the user should see a list of all the available template files and, on top of it, inputs to switch between contexts and languages. By clicking on one of the file items, a view of the internal data of the file will open, showing the template keys. In the same way, the user can click on each key to open it and see the corresponding templates, or use the forwarding token links inside the template texts (Fig. 2).
+On the right side of the home page, the user should see a list of all the available template files and, on top of it, inputs to switch between contexts and languages. By clicking on one of the file items, a view of the internal data of the file will open, showing the template keys. In the same way, the user can click on each key to open it and see the corresponding templates or use the forwarding token links inside the template texts (Fig. 2).
 
 ![File View](images/TMP-2.png)
 <p align="center">
