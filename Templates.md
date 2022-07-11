@@ -206,16 +206,11 @@ por%
 ```
 cardinal%
 ordinal_num%
-was%
 ```
 |Name|Result|
 |----|------|
 |cardinal|one, two, _number_|
 |ordinal_num|1st, 2nd, 3rd, 4th, _number_ th|
-
-|Name|Neutral|Singular|Plural|
-|----|-------|-----------------|--|
-|was|was|was|were|
 
 #### Portuguese:
 ```
