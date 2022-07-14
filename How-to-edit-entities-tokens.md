@@ -37,21 +37,21 @@ In the future, the user can expand the system by adding more types of EntityGett
 ## EntityGetterFlat
 
 ```
-construct($getter_function, $has_event = false)
+construct($getter_function, $has_only_index = false)
 ```
 \$getter_function - Name of the get method implemented by the Entity object that returns the variable's value.  
-\$has_event - Whether the getter function has an event key as an argument.  
+\$has_only_index - Whether the getter function as an event key as argument, but not an event itself.
 
 Gets the value directly from the return value of a method inside the corresponding Entity object.
 
 ## EntityGetterSub
 
 ```
-construct($getter_function, $classname, $has_event = false)
+construct($getter_function, $classname, $has_only_index = false)
 ```
 \$getter_function - Name of the get method implemented by the Main-Entity that returns the Sub-Entity object.  
 \$classname - Name of the class of the Sub-Entity.  
-\$has_event - Whether the getter function has an event key as an argument.
+\$has_only_index - Whether the getter function as an event key as argument, but not an event itself.
 
 Gets the Sub-Entity object. EntityGetterSub declarations are only used in entity lists inside a class that extends the MainEntityData abstract class.
 

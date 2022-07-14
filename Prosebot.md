@@ -5,7 +5,8 @@ Context-independent:
 - A [templates validation algorithm](Templates-Validation-Algorithm);
 - An API for getting the list of languages, the list of contexts, and validating the writing of the templates;
 - An abstract data fetcher;
-- Abstract managers for handling properties (conditions), entities, and templates.
+- Abstract managers for handling properties (conditions), entities, and templates;
+- Dedicated exception classes for error handling.
 
 Context-dependent:
 - Classes:
