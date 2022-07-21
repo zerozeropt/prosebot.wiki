@@ -63,7 +63,7 @@ Fig. 4 - Rename Key View
 
 The user can see, add, edit, delete and validate single templates.
 - Add template to key: with a template key opened, press the *Add template +* button, write the text and the condition (default: empty), and save. The system will automatically validate the pair and ask for confirmation if there are errors.
-- Edit template: click the pencil icon, edit the template and save (Fig. 5).
+- Edit template: click the pencil icon, edit the template's text and/or condition and save (Fig. 5). Some buttons with boolean signals are provided to help create composite boolean expressions for the conditions.
 - Delete template: click the trash icon and confirm when the pop-up appears.
 - Validate template: click the *Validate* button and check for error messages on the screen (Fig. 6).
 
