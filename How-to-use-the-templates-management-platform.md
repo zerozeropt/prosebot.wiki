@@ -2,6 +2,10 @@ The Templates Management Platform depends on interfaces provided by the Prosebot
 
 ## Get started
 
+Requirements:
+- Node.js (tested with version 16.15.0).
+- npm (tested with version 8.5.5).
+
 The web-app was developed under the CoreUI Free React Admin Template version 4.3.0.
 To start the Templates Management Platform run:
 ```
