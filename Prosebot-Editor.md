@@ -19,6 +19,9 @@ Prosebot Editor is composed of:
 
 ## Get started
 
+Requirements:
+- PHP version 7.4.28.
+
 To start the Prosebot Editor API run:
 ```
 cd prosebot-editor
