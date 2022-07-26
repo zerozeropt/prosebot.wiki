@@ -1,6 +1,8 @@
 ## Get started
 
-Prosebot was developed under PHP version 7.4.28.
+Requirements:
+- PHP version 7.4.28.
+
 To start the Prosebot application run:
 ```
 cd prosebot
