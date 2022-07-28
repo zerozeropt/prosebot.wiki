@@ -47,10 +47,11 @@ To start using the new language, the user must add it to the languages array in 
 ```
 function get_globals()
 {
-  $globals = [
-      "languages" => [
-        (...)
-      ]
+  return = [
+    "languages" => [
+      (...)
+    ]
+  ]
 }
 ```
 
@@ -59,10 +60,11 @@ Finally, the user must also create a correspondence between the timezone and the
 ```
 function get_globals()
 {
-  $globals = [
-      "languageToTimezone" => [
-        (...)
-      ]
+  return = [
+    "languageToTimezone" => [
+      (...)
+    ]
+  ]
 }
 ```
 

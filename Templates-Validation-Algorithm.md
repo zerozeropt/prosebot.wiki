@@ -13,7 +13,8 @@ Fig. 1 - Templates Validation Page
 2. **Languages** input
     - Brazilian Portuguese
     - English
-    - Portuguese
+    - European Portuguese
+    - Italian
     - Spanish
 3. **Hierarchy** checkbox
     - Checked = traverse the tree hierarchy, leave out of the validation the templates which are not mentioned by parent nodes; print warnings if a template key is defined but not traversed by the tree hierarchy.

@@ -25,10 +25,11 @@ To start using the new context created, the user must add it to the contexts arr
 ```
 function get_globals()
 {
-  $globals = [
-      "contexts" => [
-        (...)
-      ]
+  return = [
+    "contexts" => [
+      (...)
+    ]
+  ]
 }
 ```
 
@@ -38,10 +39,11 @@ If a user intends to validate the templates of a newly inserted context, he shou
 ```
 function get_globals()
 {
-  $globals = [
-      "main_entities_classes" => [
-        (...)
-      ]
+  return = [
+    "main_entities_classes" => [
+      (...)
+    ]
+  ]
 }
 ```
 2. With Prosebot running, go to the *Validate Templates* page and generate the context dictionary.

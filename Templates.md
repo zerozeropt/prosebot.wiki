@@ -212,7 +212,7 @@ ordinal_num%
 |cardinal|one, two, _number_|
 |ordinal_num|1st, 2nd, 3rd, 4th, _number_ th|
 
-#### Portuguese:
+#### European Portuguese:
 ```
 a%
 cardinal%
@@ -240,6 +240,46 @@ por%
 |ordinal_num|--|1ª, 2ª, _number_ ª|1º, 2º, _number_ º|1ªs, 2ªs, _number_ ªs|1ºs, 2ºs, _number_ ºs|
 |por|por|pela|pelo|pelas|pelos|
 
+#### Italian:
+```
+a%
+cardinal%
+cardinal_fem%
+da%
+di%
+in%
+ordinal%
+ordinal_fem%
+ordinal_fem_num%
+ordinal_num%
+il%
+a_il%
+da_il%
+di_il%
+in_il%
+su_il%
+```
+|Name|Neutral|Singular Feminine|Singular Masculine|Plural Feminine|Plural Masculine|
+|----|-------|-----------------|------------------|---------------|----------------|
+|a|a|alla|al|alle|ai|
+|cardinal|--|una, due, _number_|un, due, _number_|--|--|
+|cardinal_fem|--|una, due, _number_|--|--|--|
+|da|da|dalla|dal|dalle|dai|
+|di|di|della|del|delle|dei|
+|in|in|nella|nel|nelle|nei|
+|ordinale|--|prima, seconda, _number_ a|primo, secondo, _number_ o|prime, seconde, _number_ e|primi, secondi, _number_ i|
+|ordinal_fem|--|prima, seconda, _number_ a|--|prime, seconde, _number_ e|--|
+|ordinal_fem_num|--|1a, 2a, _number_ a|--|1e, 2e, _number_ e|--|
+|ordinal_num|--|1a, 2a, _number_ a|1o, 2o, _number_ o|1e, 2e, _number_ e|1i, 2i, _number_ i|
+
+|Name|Preposition|il|lo|l'|la|i|gli|le|
+|----|-----------|--|--|--|--|-|---|--|
+|a_il|a|al|allo|all'|alla|ai|agli|alle|
+|da_il|da|dal|dallo|dall'|dalla|dai|dagli|dalle|
+|di_il|di|del|dello|dell'|della|dei|degli|delle|
+|in_il|in|nel|nello|nell'|nella|nei|negli|nelle|
+|su_il|su|sul|sullo|sull'|sulla|sui|sugli|sulle|
+
 #### Spanish:
 ```
 a%
@@ -263,9 +303,4 @@ ordinal_num%
 |ordinal_fem|--|primera, segunda, _number_ ª|--|primeras, segundas, _number_ ªs|--|
 |ordinal_fem_num|--|1ª, 2ª, _number_ ª|--|1ªs, 2ªs, _number_ ªs|--|
 |ordinal_num|--|1ª, 2ª, _number_ ª|1º, 2º, _number_ º|1ªs, 2ªs, _number_ ªs|1ºs, 2ºs, _number_ ºs|
-
-
-
-
-
 

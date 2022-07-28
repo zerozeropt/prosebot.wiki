@@ -24,10 +24,10 @@ Prosebot also delivers an API for templates validation:
 
 | Method | Status codes  | URL | Params | Data | Description |
 | ------ | ------------- | --- | ------ | ---- | ----------- |
-| GET    | 200 (Success) | /api/contexts/get_contexts.php | - | - | Get the list of available contexts |
-| GET    | 200 (Success) | /api/contexts/get_languages.php | - | - | Get the list of available languages |
-| POST   | 200 (Success), 400 (Failure) | /api/validator/file.php | context, lang | data | Validate template file data |
-| POST   | 200 (Success), 400 (Failure) | /api/validator/template.php | context, lang | text, condition | Validate single template text-condition pair |
+| GET    | 200 (Success) | /api/properties/contexts | - | - | Get the list of available contexts |
+| GET    | 200 (Success) | /api/properties/languages | - | - | Get the list of available languages |
+| POST   | 200 (Success), 400 (Failure) | /api/validator/file | context, lang | data | Validate template file data |
+| POST   | 200 (Success), 400 (Failure) | /api/validator/template | context, lang | text, condition | Validate single template text-condition pair |
 
 ## Tutorial
 

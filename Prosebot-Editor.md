@@ -10,12 +10,12 @@ Prosebot Editor is composed of:
 
 | Method | Status codes | URL | Params | Data | Description |
 | ------ | ------------ | --- | ------ | ---- | ----------- |
-| DELETE | 200 (Success), 400 (Failure) | /api/delete.php | context, lang, name | - | Delete template file |
-| GET    | 200 (Success), 400 (Failure) | /api/get_files_names.php | context, lang | - | Get template files names |
-| GET    | 200 (Success), 400 (Failure) | /api/get_file_data.php | context, lang, path | - | Get the data of a specific template file |
-| POST   | 200 (Success), 400 (Failure) | /api/create.php | context, lang | file, name | Create a template file |
-| PUT    | 200 (Success), 400 (Failure) | /api/update.php | context, lang, name | file | Edit the data of a template file |
-| PUT    | 200 (Success), 400 (Failure) | /api/rename_file.php | context, lang, name | filename | Rename a template file |
+| DELETE | 200 (Success), 400 (Failure) | /api/templates/{id} | context, lang, id | - | Delete template file |
+| GET    | 200 (Success), 400 (Failure) | /api/templates/names | context, lang | - | Get template files names |
+| GET    | 200 (Success), 400 (Failure) | /api/templates/{id}/data | context, lang, id | - | Get the data of a specific template file |
+| POST   | 200 (Success), 400 (Failure) | /api/templates | context, lang | data, filename | Create a template file |
+| PUT    | 200 (Success), 400 (Failure) | /api/templates/{id}/data | context, lang, id | data | Edit the data of a template file |
+| PUT    | 200 (Success), 400 (Failure) | /api/templates/{id}/name | context, lang, id | filename | Rename a template file |
 
 ## Get started
 
