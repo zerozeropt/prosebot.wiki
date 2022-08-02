@@ -10,7 +10,7 @@ The [Templates Management Platform](Templates-Management-Platform) is a React JS
 
 ![Components Diagram](images/ComponentsDiagram.drawio.svg)
 <p align="center">
-Fig. 1 - Components Diagram
+Fig. 1 - UML components diagram.
 </p>
 
 ## Activity Diagram
@@ -21,7 +21,7 @@ Initially, the user has to choose the context of the article. Currently, Prosebo
 
 ![Activity Diagram](images/ActivityDiagram.drawio.svg)
 <p align="center">
-Fig. 2 - Activity Diagram
+Fig. 2 - UML activity diagram.
 </p>
 
 ## Class Diagram
@@ -37,5 +37,5 @@ The upper-mentioned classes are context-independent and part of the core system 
 
 ![Class Diagram](images/ClassDiagram.drawio.svg)
 <p align="center">
-Fig. 3 - Class Diagram
+Fig. 3 - UML class diagram.
 </p>

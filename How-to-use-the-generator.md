@@ -24,10 +24,10 @@ php -S localhost 8081
 
 ![Generator1](images/Generator1.png)
 <p align="center">
-Fig. 1 - Choose context view
+Fig. 1 - Choose context view.
 </p>
 
 ![Generator2](images/Generator2.png)
 <p align="center">
-Fig. 2 - Generate summary view
+Fig. 2 - Generate summary view.
 </p>

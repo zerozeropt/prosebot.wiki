@@ -26,7 +26,7 @@ To import a template file, the user must go to the *Import* page (Fig. 1) by cho
 
 ![Import Page](images/Import.png)
 <p align="center">
-Fig. 1 - Import Page
+Fig. 1 - Import page.
 </p>
 
 ## View template file
@@ -35,7 +35,7 @@ On the right side of the home page, the user should see a list of all the availa
 
 ![File View](images/TMP-2.png)
 <p align="center">
-Fig. 2 - File View
+Fig. 2 - File view.
 </p>
 
 ## Manage template files
@@ -48,7 +48,7 @@ It is possible to see, add, edit, delete and validate template files through sim
 
 ![Delete Pop-up](images/TMP-3.png)
 <p align="center">
-Fig. 3 - Delete Pop-up
+Fig. 3 - Delete pop-up.
 </p>
 
 ## Manage template keys
@@ -60,7 +60,7 @@ The user can see, add, edit and delete template keys.
 
 ![Rename Key View](images/TMP-4.png)
 <p align="center">
-Fig. 4 - Rename Key View
+Fig. 4 - Rename key view.
 </p>
 
 ## Manage templates
@@ -73,11 +73,11 @@ The user can see, add, edit, delete and validate single templates.
 
 ![Edit Template View](images/TMP-5.png)
 <p align="center">
-Fig. 5 - Edit Template View
+Fig. 5 - Edit template view.
 </p>
 
 ![Template Validation](images/TMP-6.png)
 <p align="center">
-Fig. 6 - Template Validation
+Fig. 6 - Template validation.
 </p>
 

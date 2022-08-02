@@ -2,7 +2,7 @@ An algorithm to validate the writing correction of Prosebot's templates. It enco
 
 ![TemplatesValidation](images/TemplatesValidation.png)
 <p align="center">
-Fig. 1 - Templates Validation Page
+Fig. 1 - Templates validation page.
 </p>
 
 ## Execution Settings

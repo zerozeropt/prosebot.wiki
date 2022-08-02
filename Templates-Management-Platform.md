@@ -4,12 +4,12 @@ It possesses two major views: one for importing template files (Fig. 1) and othe
 
 ![Import Page](images/Import.png)
 <p align="center">
-Fig. 1 - Import Page
+Fig. 1 - Import page.
 </p>
 
 ![Home Page](images/Home.png)
 <p align="center">
-Fig. 2 - Home Page
+Fig. 2 - Home page.
 </p>
 
 In the file import view, the user must select the context and the language to which the template file belongs before uploading it.
