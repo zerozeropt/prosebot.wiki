@@ -272,7 +272,7 @@ su_il%
 |ordinal_fem_num|--|1a, 2a, _number_ a|--|1e, 2e, _number_ e|--|
 |ordinal_num|--|1a, 2a, _number_ a|1o, 2o, _number_ o|1e, 2e, _number_ e|1i, 2i, _number_ I|
 
-| ``il'' variations | Scenario                                              | Variation |
+| il variations | Scenario                                              | Variation |
 |-------------------|-------------------------------------------------------|------|
 | Singular          | Beginning in vowel                                    | l'   |
 | Singular          | Feminine beginning in consonant                       | la   |
