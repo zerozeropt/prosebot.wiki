@@ -135,8 +135,8 @@ The condition to be fulfilled.
 - Condition has equal number of opening **(** and closing parentheses **)**;
 - At each place of the condition the number of appearances of closing parentheses **)** should always be less or equal to the number of appearances of opening parentheses **(**.
 - A closing parentheses **)** cannot be immediately followed by an opening parentheses **(**;
-- A condition cannot start or end with **&&, ||, >=, <=, <, >, == or !=** (signals);
-- Signals cannot be immediately followed by other signalss;
+- A condition cannot start or end with **&&, ||, >=, <=, <, >, == or !=** (symbols);
+- Symbols cannot be immediately followed by other symbols;
 - Boolean expressions can be equations, inequations, or variables in [[**!**]**entity.**]**property** format, linked by boolean operators **&&** (and) and **||** (or);
 - A boolean expression cannot be just a **number** or a **string**.
 
