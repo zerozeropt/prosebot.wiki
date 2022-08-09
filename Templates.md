@@ -132,7 +132,7 @@ The condition to be fulfilled.
 
 - Condition can be the **empty string** (= no condition);
 - Condition must be a boolean expression;
-- Condition has equal number of opening **(** and closing parentheses **)**;
+- Condition has equal numbers of opening **(** and closing parentheses **)**;
 - At each place of the condition the number of appearances of closing parentheses **)** should always be less or equal to the number of appearances of opening parentheses **(**.
 - A closing parentheses **)** cannot be immediately followed by an opening parentheses **(**;
 - A condition cannot start or end with **&&, ||, >=, <=, <, >, == or !=** (symbols);
