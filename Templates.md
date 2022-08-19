@@ -281,10 +281,10 @@ su_il%
 |-------------------|-----------------------------------------------------|---------|
 | l'          | Beginning in vowel                                       | Singular |
 | la          | Feminine beginning in consonant                          | Singular |
-| lo          | Masculine beginning in s or z + consonant                | Singular |
+| lo          | Masculine beginning in "s" or "z" + consonant            | Singular |
 | il          | Other masculine words                                    | Singular |
 | le          | Feminine                                                 | Plural   |
-| gli         | Masculine beginning in vowel or in s or z + consonant    | Plural   |
+| gli         | Masculine beginning in vowel or in "s" or "z" + consonant  | Plural   |
 | i           | Other masculine words                                    | Plural   |
 
 |Name|Preposition|il|lo|l'|la|i|gli|le|
