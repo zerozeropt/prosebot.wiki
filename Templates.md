@@ -272,15 +272,20 @@ su_il%
 |ordinal_fem_num|--|1a, 2a, _number_ a|--|1e, 2e, _number_ e|--|
 |ordinal_num|--|1a, 2a, _number_ a|1o, 2o, _number_ o|1e, 2e, _number_ e|1i, 2i, _number_ I|
 
-| "il" variations | Scenario                                              | Variation |
-|-------------------|-------------------------------------------------------|------|
-| Singular          | Beginning in vowel                                    | l'   |
-| Singular          | Feminine beginning in consonant                       | la   |
-| Singular          | Masculine beginning in s or z + consonant             | lo   |
-| Singular          | Other masculine words                                 | il   |
-| Plural            | Feminine                                              | le   |
-| Plural            | Masculine beginning in vowel or in s or z + consonant | gli  |
-| Plural            | Other masculine words                                 | i    |
+| "e" variations | Scenario                                              
+|-------------------|-------|
+| ed | Beginning in "i" or "e" |
+| e  | Other words |
+
+| "il" variations | Scenario                                              | Number  |
+|-------------------|-----------------------------------------------------|---------|
+| l'          | Beginning in vowel                                       | Singular |
+| la          | Feminine beginning in consonant                          | Singular |
+| lo          | Masculine beginning in s or z + consonant                | Singular |
+| il          | Other masculine words                                    | Singular |
+| le          | Feminine                                                 | Plural   |
+| gli         | Masculine beginning in vowel or in s or z + consonant    | Plural   |
+| i           | Other masculine words                                    | Plural   |
 
 |Name|Preposition|il|lo|l'|la|i|gli|le|
 |----|-----------|--|--|--|--|-|---|--|
