@@ -252,7 +252,9 @@ ordinal%
 ordinal_fem%
 ordinal_fem_num%
 ordinal_num%
+e%
 il%
+e_il%
 a_il%
 da_il%
 di_il%
@@ -292,6 +294,7 @@ su_il%
 |a_il|a|al|allo|all'|alla|ai|agli|alle|
 |da_il|da|dal|dallo|dall'|dalla|dai|dagli|dalle|
 |di_il|di|del|dello|dell'|della|dei|degli|delle|
+|e_il |ed il|e lo|e l'|e la|ed i|e gli|e le|
 |in_il|in|nel|nello|nell'|nella|nei|negli|nelle|
 |su_il|su|sul|sullo|sull'|sulla|sui|sugli|sulle|
 
