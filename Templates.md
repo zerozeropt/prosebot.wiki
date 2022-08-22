@@ -99,7 +99,7 @@ Specific part of the text to be replaced with the content of a variable.
         
 ## Connector
 
-Instantiates a preposition to link sentences and words by the correct number (singular/plural) and gender (feminine/masculine).
+Instantiates a connector to link sentences and words by the correct number (singular/plural) and gender (feminine/masculine).
 
 ### Rules
 
@@ -289,7 +289,7 @@ su_il%
 | gli         | Masculine beginning in vowel or in "s" or "z" + consonant  | Plural   |
 | i           | Other masculine words                                    | Plural   |
 
-|Name|Preposition|il|lo|l'|la|i|gli|le|
+|Name|Connector  |il|lo|l'|la|i|gli|le|
 |----|-----------|--|--|--|--|-|---|--|
 |a_il|a|al|allo|all'|alla|ai|agli|alle|
 |da_il|da|dal|dallo|dall'|dalla|dai|dagli|dalle|
